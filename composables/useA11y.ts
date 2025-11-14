@@ -19,27 +19,19 @@ export function useA11y() {
 
   // load from localStorage (client only)
   onMounted(() => {
-    try {
-      const raw = localStorage.getItem(storageKey);
-      if (raw) {
-        const parsed = JSON.parse(raw);
-        state.value = { ...state.value, ...parsed };
-      }
-      applyAll();
-    } catch (e) {
-      console.warn("useA11y: failed to load settings", e);
+    const raw = localStorage.getItem(storageKey);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      state.value = { ...state.value, ...parsed };
     }
+    applyAll();
   });
 
   // persist
   watch(
     state,
     (nv) => {
-      try {
-        localStorage.setItem(storageKey, JSON.stringify(nv));
-      } catch (e) {
-        // ignore
-      }
+      localStorage.setItem(storageKey, JSON.stringify(nv));
       applyAll();
     },
     { deep: true }
