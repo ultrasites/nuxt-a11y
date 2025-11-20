@@ -22,3 +22,6 @@ jobs:
 
       - name: Run Oxlint
         run: bun lint
+
+      - name: Run Oxfmt
+        run: bun format:check

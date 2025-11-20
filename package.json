@@ -8,14 +8,17 @@
     "build": "nuxt build",
     "preview": "nuxt preview",
     "lint": "oxlint",
-    "lint:fix": "oxlint --fix"
+    "lint:fix": "oxlint --fix",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check"
   },
   "dependencies": {
     "nuxt": "^3.14.0",
     "vue": "^3.4.0"
   },
   "devDependencies": {
-    "typescript": "^5.5.0",
-    "oxlint": "1.28.0"
+    "oxfmt": "^0.14.0",
+    "oxlint": "1.28.0",
+    "typescript": "^5.5.0"
   }
 }

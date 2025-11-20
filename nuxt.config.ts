@@ -3,7 +3,7 @@ export default defineNuxtConfig({
   css: ["~/assets/a11y.css"],
   plugins: ["~/plugins/a11y.client.ts"],
   typescript: {
-    strict: true,
+    strict: true
   },
   compatibilityDate: "2024-11-01",
   app: {
@@ -12,9 +12,9 @@ export default defineNuxtConfig({
       meta: [
         {
           name: "description",
-          content: "Accessibility Toolbar Plugin for Nuxt 3",
-        },
-      ],
-    },
-  },
+          content: "Accessibility Toolbar Plugin for Nuxt 3"
+        }
+      ]
+    }
+  }
 });
