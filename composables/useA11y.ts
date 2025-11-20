@@ -12,7 +12,7 @@ export function useA11y() {
     spacing: "normal" as "normal" | "wide",
     dyslexic: false,
     reduceMotion: false,
-    highlightLinks: false,
+    highlightLinks: false
   };
 
   const state = ref<{ [k: string]: any }>(defaultState);
@@ -102,6 +102,6 @@ export function useA11y() {
     toggleReduceMotion,
     toggleHighlightLinks,
     setSpacing,
-    reset,
+    reset
   };
 }
