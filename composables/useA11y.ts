@@ -5,7 +5,7 @@ export type FontSize = "normal" | "large" | "xlarge";
 export type Contrast = "standard" | "high" | "inverted";
 
 export function useA11y() {
-  const storageKey = "site_a11y";
+  const storageKey = "us_a11y";
   const defaultState = {
     fontSize: "normal" as FontSize,
     contrast: "standard" as Contrast,
